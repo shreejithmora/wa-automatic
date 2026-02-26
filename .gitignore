@@ -1,5 +1,11 @@
-node_modules/
-dist/
-!dist/waa-automation-antiban-protection.exe
-data/
-*.enc
+# Ignore everything
+*
+
+# Allow the installer
+!waa-automation-antiban-protection.exe
+
+# Allow .gitignore
+!.gitignore
+
+# Allow the README (professional touch)
+!README.md
